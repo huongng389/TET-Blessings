@@ -1,0 +1,184 @@
+{
+  "greetings": [
+    {
+      "id": 1,
+      "text": "Chúc mừng năm mới",
+      "translation": "Happy New Year",
+      "meaning": "The most common and beloved Tet greeting, expressing joy and celebration for the new year",
+      "origin": "Traditional greeting used throughout Vietnam for centuries",
+      "region": "all",
+      "calligraphy": "祝𢜠年𡘯"
+    },
+    {
+      "id": 2,
+      "text": "An khang thịnh vượng",
+      "translation": "Peace, health, and prosperity",
+      "meaning": "Wishing for a peaceful life, good health, and flourishing success in all endeavors",
+      "origin": "Rooted in Confucian values of harmony and prosperity",
+      "region": "all",
+      "calligraphy": "安康盛旺"
+    },
+    {
+      "id": 3,
+      "text": "Vạn sự như ý",
+      "translation": "May all things go according to your wishes",
+      "meaning": "Hoping everything unfolds smoothly and as desired throughout the year",
+      "origin": "From Chinese Buddhist and Taoist traditions, adopted into Vietnamese culture",
+      "region": "all",
+      "calligraphy": "萬事如意"
+    },
+    {
+      "id": 4,
+      "text": "Sức khỏe dồi dào",
+      "translation": "Abundant health",
+      "meaning": "Wishing for robust physical and mental well-being throughout the year",
+      "origin": "Health has always been considered the greatest wealth in Vietnamese culture",
+      "region": "all",
+      "calligraphy": "力健豐饒"
+    },
+    {
+      "id": 5,
+      "text": "Cung hỷ phát tài",
+      "translation": "Congratulations and prosperity",
+      "meaning": "Wishing for financial success and material abundance",
+      "origin": "Influenced by Chinese culture, popular among business communities",
+      "region": "southern",
+      "calligraphy": "恭喜發財"
+    },
+    {
+      "id": 6,
+      "text": "Tiền vô như nước",
+      "translation": "Money flows in like water",
+      "meaning": "Wishing for continuous and abundant financial fortune",
+      "origin": "Southern Vietnamese saying emphasizing prosperity",
+      "region": "southern",
+      "calligraphy": "錢如水入"
+    },
+    {
+      "id": 7,
+      "text": "Năm mới bình an",
+      "translation": "New year of peace",
+      "meaning": "Wishing for a tranquil and harmonious year ahead",
+      "origin": "Emphasizes the Vietnamese value of peace over material success",
+      "region": "all",
+      "calligraphy": "年𡘯平安"
+    },
+    {
+      "id": 8,
+      "text": "Phúc lộc thọ",
+      "translation": "Happiness, prosperity, and longevity",
+      "meaning": "The three pillars of a blessed life in Vietnamese tradition",
+      "origin": "Ancient concept from Chinese philosophy, deeply embedded in Vietnamese culture",
+      "region": "all",
+      "calligraphy": "福祿壽"
+    },
+    {
+      "id": 9,
+      "text": "Học hành tiến bộ",
+      "translation": "Progress in studies",
+      "meaning": "Traditional blessing for students, wishing academic success",
+      "origin": "Reflects Vietnamese cultural emphasis on education",
+      "region": "all",
+      "calligraphy": "學行進步"
+    },
+    {
+      "id": 10,
+      "text": "Làm ăn phát đạt",
+      "translation": "Business thriving and prosperous",
+      "meaning": "Wishing for successful business ventures and commercial growth",
+      "origin": "Common among merchants and entrepreneurs",
+      "region": "all",
+      "calligraphy": "生意發達"
+    },
+    {
+      "id": 11,
+      "text": "Xuân về phúc đến",
+      "translation": "Spring arrives, fortune comes",
+      "meaning": "As spring returns, so does good luck and blessings",
+      "origin": "Connects the renewal of spring with renewal of fortune",
+      "region": "northern",
+      "calligraphy": "春歸福𦤾"
+    },
+    {
+      "id": 12,
+      "text": "Gia đình sum vầy",
+      "translation": "Family unity and reunion",
+      "meaning": "Wishing for family harmony and togetherness",
+      "origin": "Family is the cornerstone of Vietnamese society",
+      "region": "all",
+      "calligraphy": "家庭團圓"
+    },
+    {
+      "id": 13,
+      "text": "Tứ bình bát ổn",
+      "translation": "Smooth and stable in all directions",
+      "meaning": "Everything proceeding smoothly without obstacles",
+      "origin": "Traditional saying emphasizing balance and stability",
+      "region": "central",
+      "calligraphy": "四平八穩"
+    },
+    {
+      "id": 14,
+      "text": "Vô tư lự",
+      "translation": "Without worries",
+      "meaning": "Living freely without anxiety or concerns",
+      "origin": "Buddhist influence, valuing peace of mind",
+      "region": "central",
+      "calligraphy": "無思慮"
+    },
+    {
+      "id": 15,
+      "text": "Sống lâu trăm tuổi",
+      "translation": "Live long to hundred years",
+      "meaning": "Traditional wish for longevity, especially for elders",
+      "origin": "Respect for age and wisdom in Vietnamese culture",
+      "region": "all",
+      "calligraphy": "長命百歲"
+    },
+    {
+      "id": 16,
+      "text": "Tài lộc đầy nhà",
+      "translation": "Wealth and fortune fill the house",
+      "meaning": "Abundant prosperity and blessings overflow in the home",
+      "origin": "Traditional wish for household prosperity",
+      "region": "all",
+      "calligraphy": "財祿滿家"
+    },
+    {
+      "id": 17,
+      "text": "Đào phai mai nở",
+      "translation": "Peach withers, apricot blooms",
+      "meaning": "Cycle of seasons bringing continuous blessings",
+      "origin": "Refers to the symbolic Tet flowers of North and South",
+      "region": "all",
+      "calligraphy": "桃萎梅綻"
+    },
+    {
+      "id": 18,
+      "text": "Như ý toại nguyện",
+      "translation": "Wishes fulfilled as desired",
+      "meaning": "All your dreams and aspirations come true",
+      "origin": "Buddhist concept of karmic fulfillment",
+      "region": "all",
+      "calligraphy": "如意遂願"
+    },
+    {
+      "id": 19,
+      "text": "Con cháu đầy đàn",
+      "translation": "Grandchildren fill the home",
+      "meaning": "Blessing for large, thriving family with many descendants",
+      "origin": "Traditional value of family expansion and continuity",
+      "region": "all",
+      "calligraphy": "子孫滿堂"
+    },
+    {
+      "id": 20,
+      "text": "Tâm an lý đắc",
+      "translation": "Mind at peace, principles fulfilled",
+      "meaning": "Inner peace and moral satisfaction",
+      "origin": "Confucian philosophy of righteous living",
+      "region": "northern",
+      "calligraphy": "心安理得"
+    }
+  ]
+}
